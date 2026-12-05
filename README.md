@@ -481,9 +481,6 @@ gdb ./webserver
 valgrind --leak-check=full ./webserver
 ```
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](https://github.com/swe-robertkibet/multithreaded-webserver-cpp/blob/main/LICENSE) file for details.
 
 ## Acknowledgments
 
@@ -491,15 +488,6 @@ This project is licensed under the MIT License - see the [LICENSE](https://githu
 - Modern C++ design patterns and idioms
 - HTTP/1.1 specification (RFC 7230-7235)
 - Performance optimization techniques from systems programming
-
-## Support
-
-For issues and questions:
-
-- [Create an issue on GitHub](https://github.com/swe-robertkibet/multithreaded-webserver-cpp/issues)
-- Check existing documentation
-- Review performance benchmarks
-- Consult architecture diagrams
 
 ---
 
